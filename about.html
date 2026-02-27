@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduERP - Smart Campus Management</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f7fb;
+}
+
+header {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0a66c2;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #0a66c2;
+}
+
+.hero {
+    padding: 100px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg,#0a66c2,#004080);
+    color: white;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 12px 20px;
+    background: white;
+    color: #0a66c2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 70px 5%;
+    text-align: center;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #0a66c2;
+}
+
+footer {
+    background: #002b5c;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EduERP</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Smart Campus Management System</h1>
+        <p>All-in-one ERP solution for colleges & universities to automate academics, administration and student lifecycle.</p>
+        <button onclick="scrollToSection('features')">Explore Features</button>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>About EduERP</h2>
+    <p>EduERP is a comprehensive education management platform that simplifies institutional processes and improves efficiency.</p>
+</section>
+
+<section class="section" id="features">
+    <h2>Core Modules</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Admissions</h3>
+            <p>Manage applications, approvals & enrollments digitally.</p>
+        </div>
+        <div class="card">
+            <h3>Attendance</h3>
+            <p>Automated student attendance tracking system.</p>
+        </div>
+        <div class="card">
+            <h3>Examinations</h3>
+            <p>Online exam scheduling, grading & result publishing.</p>
+        </div>
+        <div class="card">
+            <h3>Finance</h3>
+            <p>Fee collection, accounting & financial reports.</p>
+        </div>
+        <div class="card">
+            <h3>HR Management</h3>
+            <p>Staff records, payroll & performance tracking.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="why">
+    <h2>Why Choose Us?</h2>
+    <p>✔ Cloud Based Platform<br>
+       ✔ Secure & Scalable<br>
+       ✔ Real-time Reports<br>
+       ✔ 24/7 Support</p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@eduerp.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 EduERP | Inspired Educational ERP Website</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>

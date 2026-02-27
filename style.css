@@ -1,0 +1,13 @@
+.clr{
+
+    color: blueviolet;
+}
+.btn{
+   
+    color: forestgreen;
+
+    border-radius: 12px;
+    border-color: blue;
+    border: rgb(red, green, blue) 5px solid;
+      box-shadow:rgb(223, 21, 115)  5px 3px 8px;
+}
